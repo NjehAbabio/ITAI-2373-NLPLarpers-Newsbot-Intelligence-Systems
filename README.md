@@ -2,6 +2,9 @@
 
 We built NewsBot for our ITAI 2373 Natural Language Processing course at Houston Community College. The project started as a midterm notebook where we analyzed BBC News articles. For the final project, we turned the topic-discovery part into a web app so someone could explore the results and try an article of their own.
 
+**Midterm Repository:** https://github.com/NjehAbabio/ITAI2373-NewsBot-Midterm 
+
+
 ## App versions
 
 **Current app — Google Colab (in development).** Newsbot intelligence Systems2.0 runs a Gradio interface from `NewsBot_2_Colab_Fixed.ipynb`. The **Explore topics** tab shows the most heavily weighted words for each of five topics alongside a BBC article excerpt. The **Test an article** tab accepts a new passage and shows its estimated share for each topic.
@@ -13,7 +16,7 @@ We built NewsBot for our ITAI 2373 Natural Language Processing course at Houston
 1. Open `NewsBot_2_Colab_Fixed.ipynb` in Google Colab and scroll to **Newsbot intelligence Systems2.0 web app**.
 2. Run the three code cells in that section in order. If prompted, select the BBC News training CSV containing the `Text` column.
 3. The setup cell prints `Ready: 1,440 BBC articles and 5 topics.` when it finishes with the project dataset. Run the final cell to display the app, and keep the Colab session running while you use it.
-**Midterm Repository:** https://github.com/NjehAbabio/ITAI2373-NewsBot-Midterm 
+
 
 ## Try it
 
