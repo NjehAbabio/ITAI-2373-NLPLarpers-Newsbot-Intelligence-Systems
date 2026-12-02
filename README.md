@@ -13,6 +13,7 @@ We built NewsBot for our ITAI 2373 Natural Language Processing course at Houston
 1. Open `NewsBot_2_Colab_Fixed.ipynb` in Google Colab and scroll to **Newsbot intelligence Systems2.0 web app**.
 2. Run the three code cells in that section in order. If prompted, select the BBC News training CSV containing the `Text` column.
 3. The setup cell prints `Ready: 1,440 BBC articles and 5 topics.` when it finishes with the project dataset. Run the final cell to display the app, and keep the Colab session running while you use it.
+**Midterm Repository:** https://github.com/NjehAbabio/ITAI2373-NewsBot-Midterm 
 
 ## Try it
 
